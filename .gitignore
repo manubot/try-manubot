@@ -41,3 +41,14 @@ Thumbs.db
 
 ## Text Editors
 .vscode
+
+# WBCSD corpus pipeline – downloaded/generated data
+# (large binary + text files; only metadata tracked)
+data/raw/pages/
+data/raw/cdx_index.jsonl
+data/raw/download_log.jsonl
+data/text/
+data/corpus/*.rds
+# Keep the CSV summaries in version control
+!data/corpus/wbcsd_docs_per_year.csv
+!data/corpus/wbcsd_meta.csv
